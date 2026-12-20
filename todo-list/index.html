@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ma To-Do List : une application simple pour ajouter, organiser et sauvegarder ses tâches.">
+  <title>Ma To-Do List – TP Programmation Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#application">Aller à l’application</a>
+
+  <div class="page">
+    <header class="entete">
+      <a class="marque" href="../index.html">
+        <span class="marque__symbole" aria-hidden="true">✓</span>
+        <span>Mes petits projets</span>
+      </a>
+      <p class="entete__compteur">Projet 03 · JavaScript &amp; localStorage</p>
+    </header>
+
+    <main id="application">
+      <section class="introduction" aria-labelledby="titrePrincipal">
+        <p class="surtitre">Organisation</p>
+        <h1 id="titrePrincipal">Ma To-Do List</h1>
+        <p class="introduction__texte">
+          Notez ce que vous devez faire, cochez ce qui est terminé et gardez le cap.
+          Vos tâches restent enregistrées dans ce navigateur, même après la fermeture de la page.
+        </p>
+      </section>
+
+      <section class="carnet" aria-label="Gestionnaire de tâches">
+        <div class="carnet__spirale" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <form class="ajout" id="formulaireAjout" novalidate>
+          <label class="sr-only" for="champTache">Nouvelle tâche</label>
+          <input
+            type="text"
+            id="champTache"
+            name="tache"
+            maxlength="120"
+            placeholder="Ajouter une tâche…"
+            autocomplete="off"
+            aria-describedby="erreurAjout"
+          >
+          <button class="bouton-ajout" type="submit">
+            <span aria-hidden="true">+</span> Ajouter
+          </button>
+        </form>
+        <p class="erreur-ajout" id="erreurAjout" role="alert"></p>
+
+        <div class="outils">
+          <div class="filtres" role="group" aria-label="Filtrer les tâches">
+            <button class="filtre est-actif" type="button" data-filtre="toutes" aria-pressed="true">Toutes</button>
+            <button class="filtre" type="button" data-filtre="actives" aria-pressed="false">Actives</button>
+            <button class="filtre" type="button" data-filtre="terminees" aria-pressed="false">Terminées</button>
+          </div>
+          <p class="compteur" id="compteur" aria-live="polite">0 tâche restante</p>
+        </div>
+
+        <ul class="liste" id="listeTaches" aria-label="Liste des tâches"></ul>
+
+        <div class="vide" id="messageVide" hidden>
+          <p class="vide__illustration" aria-hidden="true">☕</p>
+          <h2 id="titreVide">Votre liste est vide</h2>
+          <p id="texteVide">Ajoutez une première tâche pour commencer votre journée.</p>
+        </div>
+
+        <footer class="carnet__pied">
+          <p>Astuce : cliquez sur le texte d’une tâche pour la modifier.</p>
+          <button class="lien-danger" id="boutonEffacerTerminees" type="button">Effacer les terminées</button>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <p><a href="../index.html">Retour à l’accueil des TP</a></p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
