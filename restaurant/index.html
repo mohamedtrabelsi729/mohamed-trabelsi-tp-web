@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le Jasmin, restaurant tunisien à La Manouba : carte des plats, présentation et réservation en ligne.">
+  <title>Le Jasmin – Restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+
+  <header class="entete" id="accueil">
+    <nav class="navigation" aria-label="Navigation principale">
+      <a class="logo" href="#accueil">
+        <span class="logo__pastille" aria-hidden="true">✦</span>
+        <span class="logo__texte">Le Jasmin<small>Cuisine tunisienne</small></span>
+      </a>
+
+      <button class="menu-burger" id="boutonMenu" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigationPrincipale">
+        <span class="menu-burger__trait"></span>
+        <span class="menu-burger__trait"></span>
+        <span class="menu-burger__trait"></span>
+      </button>
+
+      <ul class="navigation__liens" id="navigationPrincipale">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réserver</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titreHero">
+      <div class="hero__texte">
+        <p class="surtitre">Restaurant tunisien · La Manouba</p>
+        <h1 id="titreHero">Les saveurs du pays, servies avec le cœur.</h1>
+        <p class="hero__intro">
+          Des produits frais du marché, des recettes de famille et une table chaleureuse.
+          Au Jasmin, chaque plat raconte un peu de la Tunisie.
+        </p>
+
+        <div class="hero__actions">
+          <a class="bouton bouton--plein" href="#carte">Découvrir la carte</a>
+          <a class="bouton bouton--contour" href="#reservation">Réserver une table</a>
+        </div>
+
+        <ul class="hero__infos" aria-label="Informations pratiques">
+          <li><span aria-hidden="true">◷</span> Mardi – Dimanche · 12h00 – 15h00 et 19h00 – 22h30</li>
+          <li><span aria-hidden="true">⌖</span> Avenue de l’Indépendance, La Manouba</li>
+        </ul>
+      </div>
+
+      <div class="hero__visuel">
+        <figure class="hero__image">
+          <img src="images/salle.jpg" alt="Salle du restaurant Le Jasmin, avec ses tables en bois et ses lanternes chaudes" width="400" height="215">
+        </figure>
+        <p class="hero__badge">
+          <strong>Fait maison</strong>
+          Chaque jour, avec des produits frais
+        </p>
+      </div>
+    </section>
+
+    <section class="atouts" aria-label="Nos engagements">
+      <article class="atout">
+        <span class="atout__icone" aria-hidden="true">✿</span>
+        <h2>Recettes de famille</h2>
+        <p>Des plats transmis de génération en génération, préparés sur place.</p>
+      </article>
+      <article class="atout">
+        <span class="atout__icone" aria-hidden="true">☀</span>
+        <h2>Produits de saison</h2>
+        <p>Légumes, poissons et épices choisis chaque matin auprès de producteurs locaux.</p>
+      </article>
+      <article class="atout">
+        <span class="atout__icone" aria-hidden="true">♡</span>
+        <h2>Accueil chaleureux</h2>
+        <p>Un service simple et attentionné, pour un déjeuner rapide ou un long dîner.</p>
+      </article>
+    </section>
+
+    <section class="section carte" id="carte" aria-labelledby="titreCarte">
+      <div class="section__entete">
+        <p class="surtitre">À table</p>
+        <h2 id="titreCarte">Notre carte</h2>
+        <p>Six spécialités préparées à la commande. Prix en dinars tunisiens, service compris.</p>
+      </div>
+
+      <div class="plats">
+        <article class="plat">
+          <figure class="plat__image">
+            <img src="images/mechouia.jpg" alt="Salade méchouia servie dans un bol en céramique avec du thon et des olives" width="400" height="400" loading="lazy">
+            <figcaption class="plat__etiquette">Entrée</figcaption>
+          </figure>
+          <div class="plat__contenu">
+            <div class="plat__entete">
+              <h3>Salade méchouia</h3>
+              <p class="plat__prix">7,50 DT</p>
+            </div>
+            <p>Poivrons et tomates grillés, huile d’olive, thon, œuf dur et olives. Servie avec du pain tabouna.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <figure class="plat__image">
+            <img src="images/brik.jpg" alt="Brik à l’œuf doré et croustillant, accompagné d’un quartier de citron" width="400" height="400" loading="lazy">
+            <figcaption class="plat__etiquette">Entrée</figcaption>
+          </figure>
+          <div class="plat__contenu">
+            <div class="plat__entete">
+              <h3>Brik à l’œuf</h3>
+              <p class="plat__prix">5,00 DT</p>
+            </div>
+            <p>Feuille de malsouka croustillante, œuf coulant, thon et persil. Un classique à déguster chaud.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <figure class="plat__image">
+            <img src="images/couscous.jpg" alt="Couscous tunisien au poulet, pois chiches et légumes de saison dans un plat en terre cuite" width="400" height="400" loading="lazy">
+            <figcaption class="plat__etiquette">Plat</figcaption>
+          </figure>
+          <div class="plat__contenu">
+            <div class="plat__entete">
+              <h3>Couscous poulet</h3>
+              <p class="plat__prix">18,00 DT</p>
+            </div>
+            <p>Semoule roulée à la main, poulet fondant, pois chiches, carottes, courgettes et pommes de terre.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <figure class="plat__image">
+            <img src="images/poisson.jpg" alt="Dorade grillée entière avec citron grillé et légumes rôtis" width="400" height="400" loading="lazy">
+            <figcaption class="plat__etiquette">Plat</figcaption>
+          </figure>
+          <div class="plat__contenu">
+            <div class="plat__entete">
+              <h3>Poisson grillé</h3>
+              <p class="plat__prix">24,00 DT</p>
+            </div>
+            <p>Dorade fraîche grillée au charbon, citron confit, herbes fraîches et légumes rôtis de saison.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <figure class="plat__image">
+            <img src="images/tajine.jpg" alt="Part de tajine tunisien doré, accompagnée de salade fraîche" width="400" height="400" loading="lazy">
+            <figcaption class="plat__etiquette">Plat</figcaption>
+          </figure>
+          <div class="plat__contenu">
+            <div class="plat__entete">
+              <h3>Tajine tunisien</h3>
+              <p class="plat__prix">16,00 DT</p>
+            </div>
+            <p>Gratin moelleux au poulet, fromage, pommes de terre et persil, cuit au four et servi avec une salade.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <figure class="plat__image">
+            <img src="images/makroudh.jpg" alt="Makroudh au dattes et au miel, servi avec un verre de thé à la menthe" width="400" height="400" loading="lazy">
+            <figcaption class="plat__etiquette">Dessert</figcaption>
+          </figure>
+          <div class="plat__contenu">
+            <div class="plat__entete">
+              <h3>Makroudh &amp; thé</h3>
+              <p class="plat__prix">6,00 DT</p>
+            </div>
+            <p>Trois makroudh à la datte, parfumés au miel et au sésame, accompagnés d’un thé à la menthe.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="carte__note">La carte peut changer selon les arrivages. Signalez-nous toute allergie lors de votre réservation.</p>
+    </section>
+
+    <section class="section apropos" id="apropos" aria-labelledby="titreApropos">
+      <div class="apropos__image">
+        <img src="images/salle.jpg" alt="Tables dressées dans la salle du restaurant, éclairée par des lampes suspendues" width="400" height="215" loading="lazy">
+      </div>
+
+      <div class="apropos__texte">
+        <p class="surtitre">Notre histoire</p>
+        <h2 id="titreApropos">Une petite table de quartier, née d’une passion familiale.</h2>
+        <p>
+          Le Jasmin a ouvert ses portes en 2018 avec une idée simple : réunir les recettes
+          de la famille sur une même carte et les partager dans une ambiance conviviale.
+        </p>
+        <p>
+          Aujourd’hui, la cuisine est dirigée par Salma, qui choisit elle-même ses produits
+          au marché. Le pain est préparé sur place et les desserts sont faits chaque matin.
+        </p>
+
+        <blockquote class="citation">
+          « Un bon repas, c’est d’abord une bonne odeur qui vous accueille. »
+          <cite>Salma, cheffe du Jasmin</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section section--reservation" id="reservation" aria-labelledby="titreReservation">
+      <div class="reservation">
+        <div class="reservation__texte">
+          <p class="surtitre">Votre table</p>
+          <h2 id="titreReservation">Réservez votre table au Jasmin</h2>
+          <p>
+            Indiquez-nous vos disponibilités. Nous vous rappelons pour confirmer votre réservation.
+            Les demandes sont possibles jusqu’à la veille, dans la limite des places disponibles.
+          </p>
+
+          <ul class="reservation__liste">
+            <li><strong>Déjeuner :</strong> de 12h00 à 15h00</li>
+            <li><strong>Dîner :</strong> de 19h00 à 22h30</li>
+            <li><strong>Capacité :</strong> jusqu’à 12 personnes par table</li>
+          </ul>
+        </div>
+
+        <form class="formulaire" id="formulaireReservation" novalidate>
+          <div class="formulaire__grille">
+            <div class="champ">
+              <label for="nom">Nom complet *</label>
+              <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Ex. : Amine Ben Ali" aria-describedby="erreurNom">
+              <p class="erreur" id="erreurNom"></p>
+            </div>
+
+            <div class="champ">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="amine@exemple.com" aria-describedby="erreurEmail">
+              <p class="erreur" id="erreurEmail"></p>
+            </div>
+
+            <div class="champ">
+              <label for="telephone">Téléphone</label>
+              <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="Ex. : 20 123 456" aria-describedby="erreurTelephone">
+              <p class="erreur" id="erreurTelephone"></p>
+            </div>
+
+            <div class="champ">
+              <label for="personnes">Nombre de personnes *</label>
+              <input type="number" id="personnes" name="personnes" min="1" max="12" step="1" value="2" inputmode="numeric" aria-describedby="erreurPersonnes">
+              <p class="erreur" id="erreurPersonnes"></p>
+            </div>
+
+            <div class="champ">
+              <label for="date">Date *</label>
+              <input type="date" id="date" name="date" aria-describedby="erreurDate">
+              <p class="erreur" id="erreurDate"></p>
+            </div>
+
+            <div class="champ">
+              <label for="heure">Heure *</label>
+              <select id="heure" name="heure" aria-describedby="erreurHeure">
+                <option value="">Choisir une heure</option>
+                <optgroup label="Déjeuner">
+                  <option value="12:00">12h00</option>
+                  <option value="12:30">12h30</option>
+                  <option value="13:00">13h00</option>
+                  <option value="13:30">13h30</option>
+                  <option value="14:00">14h00</option>
+                  <option value="14:30">14h30</option>
+                  <option value="15:00">15h00</option>
+                </optgroup>
+                <optgroup label="Dîner">
+                  <option value="19:00">19h00</option>
+                  <option value="19:30">19h30</option>
+                  <option value="20:00">20h00</option>
+                  <option value="20:30">20h30</option>
+                  <option value="21:00">21h00</option>
+                  <option value="21:30">21h30</option>
+                  <option value="22:00">22h00</option>
+                  <option value="22:30">22h30</option>
+                </optgroup>
+              </select>
+              <p class="erreur" id="erreurHeure"></p>
+            </div>
+
+            <div class="champ champ--large">
+              <label for="demande">Demande particulière (facultatif)</label>
+              <textarea id="demande" name="demande" rows="3" placeholder="Allergie, table en terrasse, anniversaire…"></textarea>
+            </div>
+          </div>
+
+          <button class="bouton bouton--plein bouton--large" type="submit">Envoyer ma demande</button>
+          <p class="formulaire__statut" id="statutReservation" role="status" aria-live="polite" tabindex="-1"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied" id="contact">
+    <div class="pied__grille">
+      <section class="pied__bloc" aria-label="Le Jasmin">
+        <a class="logo logo--pied" href="#accueil">
+          <span class="logo__pastille" aria-hidden="true">✦</span>
+          <span class="logo__texte">Le Jasmin<small>Cuisine tunisienne</small></span>
+        </a>
+        <p>Des recettes simples, des produits frais et une équipe qui aime recevoir.</p>
+        <p class="pied__retour"><a href="../index.html">← Retour à l’accueil des TP</a></p>
+      </section>
+
+      <section class="pied__bloc" aria-labelledby="titreHoraires">
+        <h2 id="titreHoraires">Horaires</h2>
+        <ul class="horaires">
+          <li><span>Lundi</span><strong>Fermé</strong></li>
+          <li><span>Mardi – Dimanche (déjeuner)</span><strong>12h00 – 15h00</strong></li>
+          <li><span>Mardi – Dimanche (dîner)</span><strong>19h00 – 22h30</strong></li>
+        </ul>
+      </section>
+
+      <section class="pied__bloc" aria-labelledby="titreCoordonnees">
+        <h2 id="titreCoordonnees">Nous trouver</h2>
+        <address class="coordonnees">
+          <p>12, avenue de l’Indépendance<br>2010 La Manouba, Tunisie</p>
+          <p><a href="tel:+21671234567">+216 71 234 567</a></p>
+          <p><a href="mailto:bonjour@lejasmin.tn">bonjour@lejasmin.tn</a></p>
+        </address>
+      </section>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
