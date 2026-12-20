@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio des mini-projets de Programmation Web 1 : CV, restaurant, to-do list, convertisseur et jeu.">
+  <title>Mohamed Trabelsi – TP Programmation Web 1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#projets">Aller directement aux projets</a>
+
+  <header class="entete">
+    <p class="entete__etiquette">ESEN – La Manouba · 2026–2027</p>
+    <h1>Mohamed Trabelsi</h1>
+    <p class="entete__filiere">Licence en Économie Numérique</p>
+    <p class="entete__intro">
+      Bienvenue sur mon carnet de travaux pratiques. Vous trouverez ici les cinq mini-projets
+      réalisés en HTML, CSS et JavaScript, sans framework ni bibliothèque externe.
+    </p>
+    <a class="bouton" href="#projets">Découvrir mes projets</a>
+    <p class="entete__note">TP Programmation Web 1 · Travail individuel</p>
+  </header>
+
+  <main>
+    <section class="projets" id="projets" aria-labelledby="titre-projets">
+      <div class="projets__entete">
+        <p class="surtitre">Mes réalisations</p>
+        <h2 id="titre-projets">Cinq projets, cinq petites applications</h2>
+        <p>Chaque projet possède son propre dossier, avec une page HTML, une feuille de style et un script.</p>
+      </div>
+
+      <div class="projets__grille">
+        <article class="carte carte--cv">
+          <p class="carte__numero" aria-hidden="true">01</p>
+          <h3>CV / Portfolio</h3>
+          <p>Un CV en une page : présentation, parcours, compétences, projets et formulaire de contact.</p>
+          <ul class="etiquettes" aria-label="Technologies utilisées">
+            <li>HTML</li>
+            <li>CSS Grid</li>
+            <li>JavaScript</li>
+          </ul>
+          <a class="carte__lien" href="cv-portfolio/index.html">Ouvrir le projet <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="carte carte--restaurant">
+          <p class="carte__numero" aria-hidden="true">02</p>
+          <h3>Le Jasmin</h3>
+          <p>Un site vitrine de restaurant avec sa carte, un menu hamburger et un formulaire de réservation.</p>
+          <ul class="etiquettes" aria-label="Technologies utilisées">
+            <li>HTML</li>
+            <li>Flexbox</li>
+            <li>Menu mobile</li>
+          </ul>
+          <a class="carte__lien" href="restaurant/index.html">Ouvrir le projet <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="carte carte--todo">
+          <p class="carte__numero" aria-hidden="true">03</p>
+          <h3>Ma To-Do List</h3>
+          <p>Une liste de tâches simple : ajout, modification, filtres et sauvegarde dans le navigateur.</p>
+          <ul class="etiquettes" aria-label="Technologies utilisées">
+            <li>DOM</li>
+            <li>Événements</li>
+            <li>localStorage</li>
+          </ul>
+          <a class="carte__lien" href="todo-list/index.html">Ouvrir le projet <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="carte carte--convertisseur">
+          <p class="carte__numero" aria-hidden="true">04</p>
+          <h3>Convertisseur universel</h3>
+          <p>Longueurs, masses, températures et devises : un convertisseur clair avec gestion des erreurs.</p>
+          <ul class="etiquettes" aria-label="Technologies utilisées">
+            <li>JavaScript</li>
+            <li>Formulaires</li>
+            <li>Validation</li>
+          </ul>
+          <a class="carte__lien" href="convertisseur/index.html">Ouvrir le projet <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="carte carte--jeu">
+          <p class="carte__numero" aria-hidden="true">05</p>
+          <h3>Pierre–Feuille–Ciseaux</h3>
+          <p>Un jeu contre l’ordinateur avec scores, historique des manches et première équipe à cinq points.</p>
+          <ul class="etiquettes" aria-label="Technologies utilisées">
+            <li>JavaScript</li>
+            <li>Animations CSS</li>
+            <li>Historique</li>
+          </ul>
+          <a class="carte__lien" href="pierre-feuille-ciseaux/index.html">Ouvrir le projet <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>Mohamed Trabelsi  Licence en Économie Numérique</p>
+    <p>ESEN – La Manouba  TP Programmation Web 1</p>
+  </footer>
+</body>
+</html>
