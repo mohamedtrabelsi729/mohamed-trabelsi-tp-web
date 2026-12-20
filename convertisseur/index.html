@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convertisseur universel : longueurs, masses, températures et devises, avec inversion des unités.">
+  <title>Convertisseur universel – TP Programmation Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#convertisseur">Aller au convertisseur</a>
+
+  <div class="page">
+    <header class="entete">
+      <a class="marque" href="../index.html">
+        <span class="marque__symbole" aria-hidden="true">↔</span>
+        <span>Mes petits projets</span>
+      </a>
+      <p class="entete__compteur">Projet 04 · JavaScript</p>
+    </header>
+
+    <main class="convertisseur" id="convertisseur">
+      <section class="introduction" aria-labelledby="titrePrincipal">
+        <p class="surtitre">Outil pratique</p>
+        <h1 id="titrePrincipal">Convertisseur universel</h1>
+        <p class="introduction__texte">
+          Choisissez une catégorie, saisissez une valeur et obtenez le résultat tout de suite.
+          Le calcul se met à jour à chaque modification.
+        </p>
+      </section>
+
+      <section class="panneau" aria-label="Convertisseur d’unités et de devises">
+        <div class="categories" role="group" aria-label="Choisir une catégorie de conversion">
+          <button class="categorie est-active" type="button" data-categorie="longueur" aria-pressed="true">
+            <span class="categorie__icone" aria-hidden="true">↔</span>
+            <span>Longueur</span>
+          </button>
+          <button class="categorie" type="button" data-categorie="masse" aria-pressed="false">
+            <span class="categorie__icone" aria-hidden="true">⚖</span>
+            <span>Masse</span>
+          </button>
+          <button class="categorie" type="button" data-categorie="temperature" aria-pressed="false">
+            <span class="categorie__icone" aria-hidden="true">🌡</span>
+            <span>Température</span>
+          </button>
+          <button class="categorie" type="button" data-categorie="devise" aria-pressed="false">
+            <span class="categorie__icone" aria-hidden="true">DT</span>
+            <span>Devises</span>
+          </button>
+        </div>
+
+        <div class="calcul">
+          <div class="bloc bloc--depart">
+            <label class="bloc__label" for="valeur">Valeur à convertir</label>
+            <div class="champ-texte">
+              <input
+                type="text"
+                id="valeur"
+                name="valeur"
+                inputmode="decimal"
+                autocomplete="off"
+                placeholder="Ex. : 1"
+                aria-describedby="aideValeur erreurConversion"
+              >
+              <span class="champ-texte__unite" id="uniteSaisie">m</span>
+            </div>
+            <p class="aide" id="aideValeur">Utilisez un point ou une virgule pour les décimales.</p>
+          </div>
+
+          <div class="unites">
+            <div class="champ">
+              <label for="uniteDepart">Unité de départ</label>
+              <select id="uniteDepart"></select>
+            </div>
+
+            <button class="bouton-inverser" id="boutonInverser" type="button" aria-label="Inverser les unités de départ et d’arrivée" title="Inverser les unités">
+              <span aria-hidden="true">⇄</span>
+            </button>
+
+            <div class="champ">
+              <label for="uniteArrivee">Unité d’arrivée</label>
+              <select id="uniteArrivee"></select>
+            </div>
+          </div>
+
+          <p class="erreur" id="erreurConversion" role="alert"></p>
+        </div>
+
+        <div class="resultat" aria-live="polite">
+          <p class="resultat__etiquette">Résultat</p>
+          <p class="resultat__valeur">
+            <output id="resultat" for="valeur uniteDepart uniteArrivee">—</output>
+            <span class="resultat__unite" id="uniteResultat"></span>
+          </p>
+          <p class="resultat__formule" id="formuleConversion">Saisissez une valeur pour commencer.</p>
+          <p class="resultat__note" id="noteCategorie">Longueurs : facteurs exacts (1 km = 1 000 m).</p>
+        </div>
+      </section>
+
+      <section class="reperes" aria-labelledby="titreReperes">
+        <h2 id="titreReperes">Bon à savoir</h2>
+        <div class="reperes__grille">
+          <article class="repere">
+            <h3>Températures</h3>
+            <p>Les degrés Celsius peuvent être négatifs. Le zéro absolu se situe à −273,15 °C.</p>
+          </article>
+          <article class="repere">
+            <h3>Arrondi</h3>
+            <p>Les résultats sont arrondis pour rester lisibles : 6 chiffres significatifs au maximum.</p>
+          </article>
+          <article class="repere">
+            <h3>Devises</h3>
+            <p>Les taux sont indicatifs et enregistrés directement dans le script. Ils ne sont pas mis à jour en direct.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <p><a href="../index.html">Retour à l’accueil des TP</a></p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
