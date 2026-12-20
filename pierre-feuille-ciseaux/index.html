@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeu Pierre–Feuille–Ciseaux contre l'ordinateur, avec scores, historique et première équipe à cinq points.">
+  <title>Pierre–Feuille–Ciseaux – TP Programmation Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#arene">Aller directement au jeu</a>
+
+  <div class="page">
+    <header class="entete">
+      <a class="marque" href="../index.html">
+        <span class="marque__symbole" aria-hidden="true">✌</span>
+        <span>Mes petits projets</span>
+      </a>
+      <p class="entete__compteur">Projet 05 · JavaScript</p>
+    </header>
+
+    <main>
+      <section class="introduction" aria-labelledby="titrePrincipal">
+        <p class="surtitre">Petit duel</p>
+        <h1 id="titrePrincipal">Pierre – Feuille – Ciseaux</h1>
+        <p class="introduction__texte">
+          Affrontez l’ordinateur en cinq points. Pierre écrase ciseaux, ciseaux coupe feuille
+          et feuille recouvre pierre. À vous de choisir !
+        </p>
+      </section>
+
+      <section class="jeu" aria-label="Jeu Pierre–Feuille–Ciseaux">
+        <div class="tableau-scores" role="group" aria-label="Tableau des scores">
+          <article class="score score--joueur">
+            <p class="score__nom">Vous</p>
+            <output class="score__nombre" id="scoreJoueur" aria-label="Score du joueur">0</output>
+            <div class="score__jauge" aria-hidden="true">
+              <span id="jaugeJoueur"></span>
+            </div>
+            <p class="score__objectif">Objectif : 5 points</p>
+          </article>
+
+          <article class="score score--egalites">
+            <p class="score__nom">Égalités</p>
+            <output class="score__nombre" id="scoreEgalites" aria-label="Nombre d’égalités">0</output>
+            <p class="score__objectif">Personne ne marque</p>
+          </article>
+
+          <article class="score score--ordinateur">
+            <p class="score__nom">Ordinateur</p>
+            <output class="score__nombre" id="scoreOrdinateur" aria-label="Score de l’ordinateur">0</output>
+            <div class="score__jauge" aria-hidden="true">
+              <span id="jaugeOrdinateur"></span>
+            </div>
+            <p class="score__objectif">Objectif : 5 points</p>
+          </article>
+        </div>
+
+        <div class="arene" id="arene">
+          <div class="arene__camp">
+            <p class="arene__nom">Votre choix</p>
+            <div class="main" id="choixJoueur" aria-hidden="true">❔</div>
+          </div>
+
+          <div class="arene__vs" aria-hidden="true">VS</div>
+
+          <div class="arene__camp">
+            <p class="arene__nom">Ordinateur</p>
+            <div class="main" id="choixOrdinateur" aria-hidden="true">❔</div>
+          </div>
+        </div>
+
+        <div class="annonce" aria-live="polite">
+          <p class="annonce__resultat" id="messageManche">À vous de jouer !</p>
+          <p class="annonce__detail" id="detailManche">Choisissez pierre, feuille ou ciseaux ci-dessous.</p>
+        </div>
+
+        <div class="choix" role="group" aria-label="Choisir un coup">
+          <button class="bouton-choix" type="button" data-choix="pierre">
+            <span class="bouton-choix__emoji" aria-hidden="true">✊</span>
+            <span>Pierre</span>
+          </button>
+          <button class="bouton-choix" type="button" data-choix="feuille">
+            <span class="bouton-choix__emoji" aria-hidden="true">✋</span>
+            <span>Feuille</span>
+          </button>
+          <button class="bouton-choix" type="button" data-choix="ciseaux">
+            <span class="bouton-choix__emoji" aria-hidden="true">✌️</span>
+            <span>Ciseaux</span>
+          </button>
+        </div>
+
+        <div class="jeu__actions">
+          <button class="bouton-rejouer" id="boutonRejouer" type="button">
+            <span aria-hidden="true">↻</span>
+            <span id="texteRejouer">Réinitialiser la partie</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="historique" aria-labelledby="titreHistorique">
+        <div class="historique__entete">
+          <h2 id="titreHistorique">Historique des manches</h2>
+          <p id="nombreManches">0 manche jouée</p>
+        </div>
+
+        <p class="historique__vide" id="historiqueVide">Aucune manche pour le moment. Lancez-vous !</p>
+        <ol class="historique__liste" id="historique" aria-label="Manches jouées, de la plus ancienne à la plus récente"></ol>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <p><a href="../index.html">Retour à l’accueil des TP</a></p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
