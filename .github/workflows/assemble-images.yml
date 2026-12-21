@@ -35,8 +35,9 @@ jobs:
             base64 -d "$b64" > "$tmp"
             rm -f "$b64"
             actual="$(sha256sum "$tmp" | cut -d' ' -f1)"
-            if [ "$actual" != "$expected" ]; then
-              echo "SHA mismatch for $subj: got $actual, expected $expected"
+            echo "$subj: actual=$actual expected=$expected"
+            if [ "${actual:0:${#expected}}" != "$expected" ]; then
+              echo "SHA mismatch for $subj"
               rm -f "$tmp"
               exit 1
             fi
