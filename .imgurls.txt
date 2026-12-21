@@ -1,5 +1,0 @@
-restaurant/images/poisson.jpg	https://tmpfiles.org/w1Aehksb655j/poisson.jpg	510e7094
-restaurant/images/couscous.jpg	https://tmpfiles.org/wnANhRsY6LXm/couscous.jpg	585103e8
-restaurant/images/mechouia.jpg	https://tmpfiles.org/wuAVhbsr6WvK/mechouia.jpg	2675cb5e
-restaurant/images/tajine.jpg	https://tmpfiles.org/wLAOhgsWlZhE/tajine.jpg	876ffebb
-cv-portfolio/images/mohamed.jpeg	https://tmpfiles.org/wSA6hEso6R33/mohamed.jpeg	4aa5c53a
