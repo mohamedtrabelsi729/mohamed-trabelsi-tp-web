@@ -26,6 +26,7 @@ jobs:
           for marker in .imgparts/*.complete; do
             base="$(basename "$marker" .complete)"
             expected="$(tr -d '[:space:]' < "$marker")"
+            n=${#expected}
             subj="${base//__//}"
             tmp="$(mktemp)"
             b64="$(mktemp)"
@@ -36,7 +37,7 @@ jobs:
             rm -f "$b64"
             actual="$(sha256sum "$tmp" | cut -d' ' -f1)"
             echo "$subj: actual=$actual expected=$expected"
-            if [ "${actual:0:${#expected}}" != "$expected" ]; then
+            if [ "${actual:0:$n}" != "$expected" ]; then
               echo "SHA mismatch for $subj"
               rm -f "$tmp"
               exit 1
